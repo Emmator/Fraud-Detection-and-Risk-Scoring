@@ -1,1 +1,1 @@
-# Fraud-Detection-and-Risk-Scoring
+# Finlora-Fraud-Detection-and-Risk-Scoring
